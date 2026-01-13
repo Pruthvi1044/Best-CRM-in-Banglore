@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #1f2937;
+}
+
+/* ================= HERO ================= */
+.hero {
+  background:
+    url("../../images/intro-bg.jpg") no-repeat right top,
+    #f8fafc;
+  padding: 90px 0px;
+}
+
+/* .hero-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+} */
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 60px;   /* equal inner spacing */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+
+/* LEFT */
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #c0125c;
+  margin-bottom: 10px;
+}
+
+.hero-content h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #6b21a8;
+  margin-bottom: 18px;
+}
+
+.hero-content p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: #374151;
+  margin-bottom: 14px;
+  max-width: 520px;
+}
+
+.trust-text {
+  font-weight: 500;
+  color: #4b5563;
+}
+
+.cta-text {
+  font-weight: 600;
+  color: #1f2937;
+  margin-top: 10px;
+}
+
+/* BUTTON */
+.hero-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 38px;
+  background: linear-gradient(135deg, #c0125c, #7c3aed);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* RIGHT IMAGE */
+.hero-image {
+  flex: 1.2;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  /* object-fit: contain; */
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 70px 20px;
+  }
+}

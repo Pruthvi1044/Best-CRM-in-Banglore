@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  /* background: #0f172a;          dark base */
+  color: #e5e7eb;               
+
+/* ================= GLOBAL SECTIONS ================= */
+section {
+  padding: 70px 10%;
+  /* background: #0f172a; */
+}
+
+
+/* ================= BUTTONS ================= */
+.btn-primary {
+  display: inline-block;
+  background: linear-gradient(135deg, #f97316, #fb923c);
+  color: #111827;
+  padding: 13px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-secondary {
+  display: inline-block;
+  margin-top: 30px;
+  background: transparent;
+  color: #f97316;
+  padding: 13px 28px;
+  border-radius: 30px;
+  border: 1px solid #f97316;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ================= LIGHT CARD SECTIONS ================= */
+.why, .features, .modules {
+  background: #111827;
+  text-align: center;
+}
+
+/* ================= GRID ================= */
+.why-grid,
+.feature-grid,
+.module-grid,
+.need-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* ================= CARDS ================= */
+.card,
+.feature-card {
+  background: #1f2933;
+  padding: 32px 26px;
+  border-radius: 14px;
+  color: #e5e7eb;
+  border: 1px solid #2d3748;
+  transition: transform 0.3s ease;
+}
+
+.card:hover,
+.feature-card:hover {
+  transform: translateY(-6px);
+  border-color: #f97316;
+}
+
+/* ================= INTRO / CHOOSE ================= */
+.intro,
+.choose {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* ================= NEED SECTION ================= */
+.need {
+  background: linear-gradient(135deg, #f97316, #fb923c);
+  color: #111827;
+}
+
+/* ================= CTA ================= */
+.cta {
+  text-align: center;
+  background: #111827;
+}
+
+/* ================= CONTACT ================= */
+.contact form {
+  max-width: 520px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact input,
+.contact button {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #1f2933;
+  color: #e5e7eb;
+}
+
+.contact input::placeholder {
+  color: #9ca3af;
+}
+
+.contact button {
+  background: linear-gradient(135deg, #f97316, #fb923c);
+  color: #111827;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: #020617;   /* pure dark like image */
+  color: #9ca3af;
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  border-top: 1px solid #1f2933;
+}
+
+/* ================= IMAGES ================= */
+
+.intro-image img,
+.choose img {
+  width: 80%;
+  height: 90%;
+  object-fit: contain;
+  }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .hero,
+  .intro,
+  .choose {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  section {
+    padding: 60px 8%;
+  }
+}

@@ -1,0 +1,71 @@
+.crm-final-cta {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #d9c8ff, #9fc5ff);
+  text-align: center;
+}
+
+.crm-final-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.crm-final-cta h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #6b21a8;
+  margin-bottom: 22px;
+}
+
+.crm-text {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.crm-text-small {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.crm-text-small span {
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+/* CTA BUTTON */
+.crm-cta-btn {
+  display: inline-block;
+  padding: 14px 36px;
+  background: linear-gradient(135deg, #c0125c, #6b21a8);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease;
+}
+
+.crm-cta-btn:hover {
+  transform: translateY(-3px);
+}
+
+.crm-bottom-text {
+  margin-top: 35px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .crm-final-cta h2 {
+    font-size: 26px;
+  }
+
+  .crm-final-cta {
+    padding: 70px 0;
+  }
+}

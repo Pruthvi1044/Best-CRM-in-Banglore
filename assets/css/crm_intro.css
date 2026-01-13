@@ -1,0 +1,220 @@
+/* ================= CRM GROW (ULTRA PREMIUM) ================= */
+
+.crm-grow {
+  padding: 65px 0;
+  background: linear-gradient(
+    180deg,
+    #f7f6ff 0%,
+    #f1efff 100%
+  );
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle background accents */
+.crm-grow::before,
+.crm-grow::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.35;
+}
+
+.crm-grow::before {
+  width: 280px;
+  height: 280px;
+  background: #c0125c;
+  top: -80px;
+  left: -80px;
+}
+
+.crm-grow::after {
+  width: 320px;
+  height: 320px;
+  background: #7c3aed;
+  bottom: -100px;
+  right: -100px;
+}
+
+.crm-grow-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 90px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= IMAGE CARD ================= */
+
+.crm-grow-image {
+  flex: 1;
+  background: linear-gradient(
+    180deg,
+    #ffffff,
+    #fafaff
+  );
+  padding: 38px;
+  border-radius: 26px;
+  box-shadow:
+    0 30px 70px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transition: all 0.45s ease;
+}
+
+/* floating border glow */
+.crm-grow-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 26px;
+  border: 2px solid rgba(192, 18, 92, 0.18);
+  pointer-events: none;
+}
+
+/* soft inner shine */
+.crm-grow-image::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border-radius: 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(192,18,92,0.08),
+    rgba(124,58,237,0.08)
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.crm-grow-image:hover {
+  transform: translateY(-14px) scale(1.02);
+  box-shadow:
+    0 45px 90px rgba(0, 0, 0, 0.2);
+}
+
+.crm-grow-image:hover::after {
+  opacity: 1;
+}
+
+.crm-grow-image img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= CONTENT ================= */
+
+.crm-grow-content {
+  flex: 1;
+}
+
+.crm-grow-content h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #c0125c;
+  margin-bottom: 22px;
+  line-height: 1.25;
+}
+
+.crm-grow-content p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.85;
+  margin-bottom: 30px;
+  max-width: 540px;
+}
+
+/* ================= LIST ================= */
+
+.crm-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 45px;
+}
+
+.crm-features li {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 18px;
+  padding-left: 38px;
+  position: relative;
+  line-height: 1.7;
+}
+
+/* check badge */
+.crm-features li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 24px;
+  height: 24px;
+  background: linear-gradient(135deg, #c0125c, #7c3aed);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+/* ================= BUTTON ================= */
+
+.crm-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 44px;
+  background: linear-gradient(135deg, #c0125c, #7c3aed);
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 34px;
+  text-decoration: none;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  transition: all 0.35s ease;
+}
+
+.crm-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .crm-grow {
+    padding: 55px 0;
+  }
+
+  .crm-grow-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 55px;
+  }
+
+  .crm-grow-content h2 {
+    font-size: 28px;
+  }
+
+  .crm-grow-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .crm-features li {
+    text-align: left;
+  }
+}

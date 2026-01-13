@@ -1,0 +1,203 @@
+/* ================= CRM CHOOSE (ULTRA ATTRACTIVE) ================= */
+
+.crm-choose {
+  padding: 65px 0;
+  background: linear-gradient(135deg, #e6d9ff, #9fc9ff);
+  position: relative;
+  overflow: hidden;
+}
+
+/* layered background glow */
+.crm-choose::before,
+.crm-choose::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.35;
+}
+
+.crm-choose::before {
+  width: 320px;
+  height: 320px;
+  background: #7b2cbf;
+  top: -120px;
+  left: -120px;
+}
+
+.crm-choose::after {
+  width: 360px;
+  height: 360px;
+  background: #e11d48;
+  bottom: -140px;
+  right: -140px;
+}
+
+.crm-choose-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 90px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= LEFT CONTENT ================= */
+
+.crm-choose-content {
+  flex: 1;
+}
+
+.crm-choose-content h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #7b2cbf;
+  margin-bottom: 22px;
+  line-height: 1.25;
+}
+
+.crm-choose-content p {
+  font-size: 15.8px;
+  color: #444;
+  line-height: 1.85;
+  margin-bottom: 34px;
+  max-width: 560px;
+}
+
+.crm-choose-content p span {
+  color: #e11d48;
+  font-weight: 600;
+}
+
+/* ================= FEATURE POINTS ================= */
+
+.crm-points {
+  list-style: none;
+  padding: 0;
+}
+
+.crm-points li {
+  font-size: 14.8px;
+  color: #333;
+  margin-bottom: 20px;
+  padding-left: 52px;
+  position: relative;
+  line-height: 1.7;
+  transition: transform 0.3s ease;
+}
+
+.crm-points li:hover {
+  transform: translateX(6px);
+}
+
+/* premium icon badge */
+.crm-points li::before {
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffffff, #f4f4ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* ICONS */
+.crm-points li.lead::before { content: "📩"; }
+.crm-points li.deal::before { content: "📊"; }
+.crm-points li.auto::before { content: "⚙️"; }
+.crm-points li.mobile::before { content: "📱"; }
+
+/* ================= RIGHT IMAGE CARD ================= */
+
+.crm-choose-image {
+  flex: 1;
+  background: linear-gradient(180deg, #ffffff, #f9f8ff);
+  padding: 38px;
+  border-radius: 24px;
+  box-shadow:
+    0 30px 70px rgba(0,0,0,0.18);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transition: all 0.45s ease;
+}
+
+/* glowing border */
+.crm-choose-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  border: 2px solid rgba(123,44,191,0.25);
+  pointer-events: none;
+}
+
+/* inner light sweep */
+.crm-choose-image::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    rgba(123,44,191,0.08),
+    rgba(225,29,72,0.08)
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.crm-choose-image:hover {
+  transform: translateY(-14px) scale(1.02);
+  box-shadow:
+    0 45px 90px rgba(0,0,0,0.25);
+}
+
+.crm-choose-image:hover::after {
+  opacity: 1;
+}
+
+/* IMAGE */
+.crm-choose-image img {
+  width: 100%;
+  max-width: 410px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .crm-choose {
+    padding: 55px 0;
+  }
+
+  .crm-choose-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 55px;
+  }
+
+  .crm-choose-content h2 {
+    font-size: 28px;
+  }
+
+  .crm-choose-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .crm-points li {
+    text-align: left;
+  }
+}

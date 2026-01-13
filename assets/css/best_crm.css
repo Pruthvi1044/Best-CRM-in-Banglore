@@ -1,0 +1,60 @@
+.why-bizplus {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #e6d9ff, #9fd3ff);
+  text-align: center;
+}
+
+.why-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.why-bizplus h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1e2a78;
+}
+
+.why-bizplus h2 span {
+  color: #e11d48;
+}
+
+.why-subtitle {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #555;
+}
+
+.icon {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.rocket { color: #c026d3; }
+.gear { color: #e11d48; }
+.briefcase { color: #1e40af; }
+.lightning { color: #e11d48; }
+
+.why-btn {
+  margin-top: 50px;
+}
+
+.why-btn a {
+  display: inline-block;
+  padding: 14px 30px;
+  background: linear-gradient(135deg, #e11d48, #7c3aed);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+@media (max-width: 600px) {
+  
+  .why-bizplus h2 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,153 @@
+/* ================= WHY BIZPLUS ================= */
+
+.why-bizplus {
+  background: linear-gradient(135deg, #e6d9ff, #9fd3ff); /* SAME */
+  text-align: center;
+  padding: 50px 0 60px;
+  height: 700px;
+}
+
+.why-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+/* Heading */
+.why-bizplus h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1e2a78;
+  margin-bottom: 10px;
+}
+
+.why-bizplus h2 span {
+  color: #e11d48; /* SAME */
+}
+
+@media (max-width: 600px) {
+  .why-bizplus h2 {
+    font-size: 28px;
+  }
+}
+
+/* Subtitle */
+.why-subtitle {
+  font-size: 16px;
+  color: #1e2a78;
+  opacity: 0.85;
+  margin-top: 12px;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ================= CARDS ================= */
+
+.why-cards {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.why-card {
+  background: #ffffff;
+  padding: 42px 28px;
+  border-radius: 18px;
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.12);
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle top highlight */
+.why-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #e11d48, #1e40af);
+}
+
+/* Hover */
+.why-card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* Icon */
+.icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e6d9ff, #9fd3ff); /* SAME THEME */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Title */
+.why-card h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #1e40af;
+  margin-bottom: 14px;
+}
+
+.why-card h3.pink {
+  color: #e11d48;
+}
+
+/* Text */
+.why-card p {
+  font-size: 14.5px;
+  color: #444;
+  line-height: 1.7;
+}
+
+/* ================= BUTTON ================= */
+
+.why-btn {
+  margin-top: 60px;
+}
+
+.why-btn a {
+  display: inline-block;
+  padding: 15px 42px;
+  background: linear-gradient(135deg, #e11d48, #1e40af); /* SAME COLORS */
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.why-btn a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.4);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .why-cards {
+    grid-template-columns: 1fr;
+  }
+}
